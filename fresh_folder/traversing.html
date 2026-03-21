@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Traversing Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="traversing">
+  <main class="container">
+    <h1>DOM Traversing</h1>
+    <a class="back" href="index.html">Back</a>
+
+    <section class="card">
+      <h2>Traversal Methods</h2>
+      <div class="controls">
+        <button id="tr-parent">parent()</button>
+        <button id="tr-parents">parents()</button>
+        <button id="tr-parents-until">parentsUntil()</button>
+        <button id="tr-children">children()</button>
+        <button id="tr-find">find()</button>
+      </div>
+      <div class="controls">
+        <button id="tr-siblings">siblings()</button>
+        <button id="tr-next">next()</button>
+        <button id="tr-next-all">nextAll()</button>
+        <button id="tr-next-until">nextUntil()</button>
+        <button id="tr-prev">prev()</button>
+        <button id="tr-prev-all">prevAll()</button>
+        <button id="tr-prev-until">prevUntil()</button>
+      </div>
+      <div class="controls">
+        <button id="tr-first">first()</button>
+        <button id="tr-last">last()</button>
+        <button id="tr-eq">eq(2)</button>
+        <button id="tr-filter">filter(.road)</button>
+        <button id="tr-not">not(.road)</button>
+        <button id="tr-clear">Clear</button>
+      </div>
+    </section>
+
+    <section id="root" class="card">
+      <div id="level1">
+        <div id="level2">
+          <ul id="travList">
+            <li class="node road">Roads</li>
+            <li class="node water activeNode">Water</li>
+            <li class="node electricity">Electricity</li>
+            <li class="node road">Roads 2</li>
+            <li class="node park">Parks</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted">Active node: Water</p>
+    </section>
+  </main>
+</body>
+</html>

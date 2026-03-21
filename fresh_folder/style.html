@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="style">
+  <main class="container">
+    <h1>Style Manipulation</h1>
+    <a class="back" href="index.html">Back</a>
+
+    <section class="card">
+      <p id="styleText">Change my style using jQuery methods</p>
+      <div class="controls">
+        <button id="st-css">css()</button>
+        <button id="st-add">addClass()</button>
+        <button id="st-remove">removeClass()</button>
+        <button id="st-toggle">toggleClass()</button>
+        <button id="st-has">hasClass()</button>
+      </div>
+      <p id="styleOutput" class="output">Output...</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="events">
+  <main class="container">
+    <h1>Event Handling Methods</h1>
+    <a class="back" href="index.html">Back</a>
+
+    <section class="card">
+      <h2>Mouse Events</h2>
+      <div class="controls">
+        <button id="ev-click">click</button>
+        <button id="ev-dblclick">dblclick</button>
+      </div>
+      <div id="mouseArea" class="box">mouseenter / mouseleave / hover / mousedown / mouseup area</div>
+    </section>
+
+    <section class="card">
+      <h2>Keyboard Events</h2>
+      <input id="keyInput" type="text" placeholder="Type here for keypress/keydown/keyup" />
+    </section>
+
+    <section class="card">
+      <h2>Form Events + on()/off()</h2>
+      <form id="eventForm">
+        <input id="nameField" type="text" placeholder="focus / blur demo" />
+        <select id="deptField">
+          <option value="">Choose dept</option>
+          <option>Roads</option>
+          <option>Water</option>
+        </select>
+        <button type="submit">submit</button>
+      </form>
+      <div class="controls">
+        <button id="bindOn" type="button">on()</button>
+        <button id="unbindOff" type="button">off()</button>
+      </div>
+      <button id="onOffTarget" type="button">Target for on/off</button>
+    </section>
+
+    <p id="eventOutput" class="output">Output...</p>
+  </main>
+</body>
+</html>

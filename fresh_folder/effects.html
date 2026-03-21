@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Effects Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="effects">
+  <main class="container">
+    <h1>Effects and Animation Control</h1>
+    <a class="back" href="index.html">Back</a>
+
+    <section class="card">
+      <h2>Basic / Fade / Slide Effects</h2>
+      <div class="controls">
+        <button id="fx-show">show()</button>
+        <button id="fx-hide">hide()</button>
+        <button id="fx-toggle">toggle()</button>
+        <button id="fx-fade-in">fadeIn()</button>
+        <button id="fx-fade-out">fadeOut()</button>
+        <button id="fx-fade-toggle">fadeToggle()</button>
+        <button id="fx-fade-to">fadeTo()</button>
+        <button id="fx-slide-down">slideDown()</button>
+        <button id="fx-slide-up">slideUp()</button>
+        <button id="fx-slide-toggle">slideToggle()</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Animation + Controls</h2>
+      <div class="controls">
+        <button id="fx-animate">animate()</button>
+        <button id="fx-stop">stop()</button>
+        <button id="fx-finish">finish()</button>
+        <button id="fx-delay">delay()</button>
+        <button id="fx-queue">queue()</button>
+        <button id="fx-dequeue">dequeue()</button>
+        <button id="fx-clear-queue">clearQueue()</button>
+        <button id="fx-reset">Reset</button>
+      </div>
+    </section>
+
+    <div id="effectBox" class="effect-box">Effect Box</div>
+    <p id="fxOutput" class="output">Output...</p>
+  </main>
+</body>
+</html>

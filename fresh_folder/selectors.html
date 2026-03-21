@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selectors Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="selectors">
+  <main class="container">
+    <h1>Selectors</h1>
+    <a class="back" href="index.html">Back</a>
+
+    <section class="card">
+      <h2>Basic Selectors</h2>
+      <div class="controls">
+        <button id="sel-element">$("p")</button>
+        <button id="sel-id">$("#special")</button>
+        <button id="sel-class">$(".group")</button>
+        <button id="sel-multi">$("p, .boxA")</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Hierarchy Selectors</h2>
+      <div class="controls">
+        <button id="sel-parent-child">$("section p")</button>
+        <button id="sel-direct-child">$("ul > li")</button>
+        <button id="sel-adjacent">$(".adjacent + .next")</button>
+        <button id="sel-siblings">$(".adjacent ~ .sib")</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Filter Selectors</h2>
+      <div class="controls">
+        <button id="sel-first">:first</button>
+        <button id="sel-last">:last</button>
+        <button id="sel-eq">:eq(2)</button>
+        <button id="sel-even-odd">:even and :odd</button>
+        <button id="sel-not">:not(.skip)</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Attribute Selectors</h2>
+      <div class="controls">
+        <button id="sel-attr">[data-role]</button>
+        <button id="sel-attr-value">[data-role='admin']</button>
+        <button id="sel-attr-start">[data-code^='city']</button>
+        <button id="sel-attr-end">[data-code$='fix']</button>
+        <button id="sel-attr-contain">[data-code*='ityf']</button>
+      </div>
+      <button id="sel-clear">Clear All</button>
+    </section>
+
+    <section class="card demo">
+      <p class="group">Paragraph One</p>
+      <p id="special">Paragraph Two (special)</p>
+      <p class="group skip">Paragraph Three (skip class)</p>
+      <div class="boxA">Box A</div>
+
+      <section class="nest">
+        <p>Nested paragraph</p>
+      </section>
+
+      <ul id="listOne">
+        <li>One</li>
+        <li>Two</li>
+        <li>Three</li>
+      </ul>
+
+      <div class="adjacent">Anchor</div>
+      <div class="next">Adjacent next</div>
+      <div class="sib">Sibling A</div>
+      <div class="sib">Sibling B</div>
+
+      <p data-role="admin" data-code="cityfix">Admin cityfix</p>
+      <p data-role="user" data-code="citizen">User citizen</p>
+      <p data-role="staff" data-code="myfix">Staff myfix</p>
+    </section>
+  </main>
+</body>
+</html>

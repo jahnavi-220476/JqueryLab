@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attributes Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="attributes">
+  <main class="container">
+    <h1>Attribute Methods</h1>
+    <a class="back" href="index.html">Back</a>
+
+    <section class="card">
+      <h2>attr() / removeAttr()</h2>
+      <img id="cityImg" src="https://via.placeholder.com/240x120?text=CityFix" alt="placeholder-image" />
+      <div class="controls">
+        <button id="attr-change-src">Change Source</button>
+        <button id="attr-set-alt">Set Alt</button>
+        <button id="attr-remove-alt">removeAttr('alt')</button>
+        <button id="attr-read-alt">Read Alt</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>prop()</h2>
+      <label><input type="checkbox" id="agreeBox" /> Accept Terms</label>
+      <div class="controls">
+        <button id="prop-disable">Disable Checkbox</button>
+        <button id="prop-enable">Enable Checkbox</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>val()</h2>
+      <input id="nameInput" type="text" placeholder="Enter your name" />
+      <div class="controls">
+        <button id="val-read">Read Value</button>
+        <button id="val-set">Set Value</button>
+      </div>
+    </section>
+
+    <p id="attrOutput" class="output">Output...</p>
+  </main>
+</body>
+</html>
